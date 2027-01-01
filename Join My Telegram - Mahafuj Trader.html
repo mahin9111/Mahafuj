@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Join My Telegram</title>
+<meta name="claude:search" content="A simple one-screen landing page with a button to join a Telegram channel and a second button to message a Telegram user.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+Da+2:wght@800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@900&display=swap">
+<style>
+.bn{font-family:'Baloo Da 2','Hind Siliguri',sans-serif;font-weight:800;font-size:1.35rem;line-height:1.6}
+.bn span{display:block;background:linear-gradient(100deg,#fff 35%,#4cf5c0 50%,#fff 65%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:rise 1s cubic-bezier(.2,.9,.2,1) .3s both,sheen 3.5s linear 1.3s infinite}
+.bn span+span{animation-delay:.6s,1.6s}
+@keyframes rise{from{opacity:0;filter:blur(12px);transform:translateY(24px) scale(.92)}}
+@keyframes sheen{from{background-position:100% 0}to{background-position:-150% 0}}
+@media (prefers-reduced-motion:reduce){.bn span{animation:none}}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%}
+body{display:flex;align-items:center;justify-content:center;padding:24px;background:#000;color:#fff;font-family:system-ui,sans-serif;text-align:center}
+canvas{position:fixed;inset:0;width:100%;height:100%;opacity:.8;pointer-events:none}
+main{position:relative;padding:28px 20px;border:1px solid #00ff6655;border-radius:28px;background:#000a;width:100%;max-width:380px;animation:up .8s ease both}
+.icon{width:96px;height:96px;margin:0 auto 24px;border-radius:50%;background:#229ED9;display:grid;place-items:center;box-shadow:0 0 48px #229ed988}
+h1{font-size:2rem;margin-bottom:10px}
+p{color:#b8cbdc;margin-bottom:32px}
+.join{display:block;padding:18px;border-radius:999px;background:#229ED9;color:#fff;font-size:1.2rem;font-weight:700;text-decoration:none;animation:pulse 2s infinite}
+.user{display:block;margin-top:24px;padding:14px 12px;border:2px solid #229ED9;border-radius:999px;color:#fff;font-size:.95rem;text-decoration:none;overflow-wrap:anywhere}
+@keyframes pulse{0%{box-shadow:0 0 0 0 #229ed9aa}100%{box-shadow:0 0 0 18px #229ed900}}
+@keyframes up{from{opacity:0;transform:translateY(30px)}}
+.join,.user{position:relative;overflow:hidden;border:1px solid #fff6;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);-webkit-tap-highlight-color:transparent;transition:transform .35s cubic-bezier(.34,1.8,.5,1),filter .2s}
+.join::after,.user::after{content:'';position:absolute;top:0;bottom:0;left:-60%;width:40%;background:linear-gradient(90deg,transparent,#fff8,transparent);transform:skewX(-20deg);animation:shine 3s ease-in-out infinite}
+.user::after{animation-delay:1.5s}
+.join:active,.user:active{transform:scale(.93);filter:brightness(1.3);transition-duration:.08s}
+@keyframes shine{0%{left:-60%}45%,100%{left:130%}}
+@keyframes float{50%{translate:0 -5px}}
+.join{background:linear-gradient(180deg,#4cc4f5,#1d8fd0)!important}
+.user{background:linear-gradient(180deg,#ffffff2e,#ffffff0d);box-shadow:inset 0 1px 0 #fff7,0 10px 30px #229ed955;animation:float 3s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){.join,.user,.join::after,.user::after{animation:none}}
+.user{width:65%;margin:22px auto 0;padding:13px 0;font-size:1.25rem;font-style:italic;font-weight:800;letter-spacing:3px;text-transform:uppercase;text-shadow:0 0 12px #8fe3ff;border:2px solid transparent;background:linear-gradient(#0b1e2e,#0b1e2e) padding-box,linear-gradient(90deg,#0f6,#4cc4f5,#b06cff,#0f6) border-box;background-size:200% 100%;box-shadow:0 0 22px #4cc4f577;animation:slide .9s cubic-bezier(.2,1.2,.3,1) both,glow 3s linear infinite}
+@keyframes slide{from{opacity:0;transform:translateX(-120px)}}
+@keyframes glow{to{background-position:200% 0}}
+@media (prefers-reduced-motion:reduce){.user{animation:none}}
+h1{font-family:'Orbitron',system-ui,sans-serif;font-weight:900;text-transform:uppercase;letter-spacing:1px;background:linear-gradient(90deg,#4cc4f5,#fff,#0f6,#4cc4f5);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 10px #4cc4f5aa);animation:title 4s linear infinite}
+@keyframes title{to{background-position:300% 0}}
+.join{background:linear-gradient(135deg,#ffffff40,#229ed955 45%,#ffffff14)!important;border:1px solid #ffffff80;box-shadow:inset 0 1px 1px #fffc,inset 0 -8px 20px #229ed966,0 12px 32px #229ed966;text-shadow:0 1px 8px #0008;animation:none}
+.bn{animation:sway 3s ease-in-out infinite}
+@keyframes sway{0%,100%{transform:translateX(-10px) rotate(-1deg)}50%{transform:translateX(10px) rotate(1deg)}}
+main{overflow:hidden;isolation:isolate;animation:up .8s ease both,lamp 3s ease-in-out 1s infinite}
+main::before{content:'';position:absolute;z-index:-1;top:-20%;bottom:-20%;left:-70%;width:55%;background:linear-gradient(90deg,transparent,#7fe9ff38,transparent);transform:skewX(-18deg);animation:beam 3.5s ease-in-out infinite}
+@keyframes beam{to{left:140%}}
+@keyframes lamp{0%,100%{box-shadow:0 0 12px #00ff6633}50%{box-shadow:0 0 36px #4cc4f5aa}}
+@media (prefers-reduced-motion:reduce){h1,.bn,main,main::before{animation:none}}
+</style>
+</head>
+<body>
+<canvas id="rain" aria-hidden="true"></canvas>
+<main>
+<div class="icon"><svg width="48" height="48" viewBox="0 0 24 24" fill="#fff"><path d="M2 11.5 21 3l-3.5 18-6-4.5-3 3v-5L18 7 6 13.5z"/></svg></div>
+<h1>Join Our Channel</h1>
+<p class="bn" lang="bn"><span>সবার আগে নতুন আপডেট পেতে</span><span>Telegram চ্যানেলে জয়েন করুন</span></p>
+<!-- channel link -->
+<a class="join" href="https://t.me/MT_TRADER_99" target="_blank" rel="noopener">Join Telegram</a>
+<!-- username -->
+<a class="user" href="https://t.me/MAHAFUJ_TRADER" target="_blank" rel="noopener">Message</a>
+</main>
+<script>
+const c=document.getElementById('rain'),x=c.getContext('2d');
+const G='ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789';
+const ch=()=>G[Math.random()*G.length|0];
+let d=[],last=0;
+function drop(any){const z=.35+Math.random()*.65,s=8+z*12;return{z,s,x:Math.random()*c.width,y:any?Math.random()*c.height:-Math.random()*300,v:60+z*180,t:Array.from({length:8+(Math.random()*12|0)},ch)}}
+function size(){c.width=innerWidth;c.height=innerHeight;d=Array.from({length:Math.min(110,c.width/7|0)},()=>drop(true)).sort((a,b)=>a.z-b.z)}
+function draw(now){
+const dt=Math.min((now-last)/1000,.05);last=now;
+x.clearRect(0,0,c.width,c.height);
+d.forEach(p=>{
+p.y+=p.v*dt;
+if(Math.random()<.08)p.t[Math.random()*p.t.length|0]=ch();
+p.x=(p.x+c.width)%c.width;
+x.font=p.s+'px monospace';
+p.t.forEach((g,i)=>{
+const a=(1-i/p.t.length)*p.z;
+x.fillStyle=i?'hsla('+(150+(1-p.z)*70)+',100%,55%,'+a+')':'#eafff5';
+x.shadowColor='#0fa';x.shadowBlur=i?0:14;
+x.fillText(g,p.x,p.y-i*p.s);
+});
+if(p.y-p.t.length*p.s>c.height)Object.assign(p,drop(false));
+});
+requestAnimationFrame(draw);
+}
+size();addEventListener('resize',size);requestAnimationFrame(draw);
+</script>
+</body>
+</html>
